@@ -5,6 +5,6 @@
 
 
 
-                                   **!Wiki Ejercicios de Inteligencia de negocios!**
+                              **!Wiki Ejercicios de Inteligencia de negocios!**
 
 
