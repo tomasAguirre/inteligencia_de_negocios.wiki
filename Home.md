@@ -2,9 +2,5 @@
 
 **!wiki Ejercicios de Inteligencia de Negocios!**
 
-    _..----------..      _.-----._     
- .-~                ~-..-         -.   
- |.                  .||-_       _-|    
- |"-..____________..-"||  ~-----~  |   
- |        DW         .`|   OLTP    |
-  "-..____________..-" `._________.'
+
+![Almacen de datos](https://thumbs.dreamstime.com/t/base-de-datos-del-almac%C3%A9n-de-la-inteligencia-empresarial-de-los-datos-53731174.jpg)
